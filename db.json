@@ -1,0 +1,57 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin@cine.com",
+      "password": "A123456",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "user1@cine.com",
+      "password": "B123456",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "username": "user2@cine.com",
+      "password": "C123456",
+      "role": "user"
+    }
+  ],
+  "funciones": [
+    {
+      "id": "f1",
+      "pelicula": "MICHAEL JACKSON",
+      "sala": "Sala IMAX",
+      "fecha": "2026-06-10",
+      "hora": "19:00",
+      "capacidadTotal": 100,
+      "cuposDisponibles": 91,
+      "estado": "Activa"
+    },
+    {
+      "pelicula": "BARBIE",
+      "sala": "Sala 2",
+      "fecha": "2026-06-25",
+      "hora": "02:00",
+      "capacidadTotal": 20,
+      "cuposDisponibles": 14,
+      "estado": "Activa",
+      "id": "KlIEXUkqYyQ"
+    }
+  ],
+  "reservas": [
+    {
+      "usuario": "user1@cine.com",
+      "userId": "2",
+      "funcionId": "KlIEXUkqYyQ",
+      "pelicula": "BARBIE",
+      "cantidadEntradas": 1,
+      "fechaReserva": "2026-06-05",
+      "estado": "Confirmada",
+      "id": "RuVQZiW4k_M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
